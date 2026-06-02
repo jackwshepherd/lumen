@@ -1,5 +1,6 @@
 .DS_Store
 .gitignore
+sources/
 node_modules
 public
 prof
